@@ -1,0 +1,38 @@
+body {
+    background-color: #f8f9fa;
+    padding-top: 20px;
+}
+
+.task-container {
+    max-width: 800px; /* Limita a largura */
+    margin: 0 auto;
+}
+
+/* Estilo para tarefas clicáveis (para abrir o modo de edição) */
+.cursor-pointer {
+    cursor: pointer;
+}
+
+/* Bolinha de tarefa cumprida */
+.form-check-input {
+    cursor: pointer;
+    width: 1.3em;
+    height: 1.3em;
+}
+
+/* Título da tarefa riscado quando completada */
+.completed-text {
+    text-decoration: line-through;
+    color: #6c757d;
+}
+
+/* Cor vermelha para tarefas vencidas e símbolo de atenção */
+.task-overdue {
+    background-color: #ffe6e6 !important; /* Vermelho claro */
+    border-color: #ffcccc;
+}
+
+/* Ajuste do botão de deletar */
+.btn-delete {
+    z-index: 10; /* Garante que o botão fique sobreposto se necessário */
+}

@@ -1,0 +1,18 @@
+# --- Arquivos do Sistema Operacional ---
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- Arquivos locais do VS Code, PHPStorm, etc.
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# --- Logs de Erro do PHP ---
+# Se o código der erro, o XAMPP pode criar esses arquivos.
+error_log
+*.log
+
+# --- Dependências (para atualizaçõa futura usar Composer) ---
+vendor/
